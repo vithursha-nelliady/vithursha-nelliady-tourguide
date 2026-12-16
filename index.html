@@ -1,0 +1,87 @@
+<html>
+<head>
+<title>Tour Guide</title>
+<link rel="stylesheet" href="BootStrap\Bootstrap-docs\Css\bootstrap.min.css">
+<script src="BootStrap\Bootstrap-docs\Js\bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<header>
+<nav class="navbar bg-dark text-white">
+<img src="Media\WhatsApp Image 2026-12-04 at 06.30.00.jpeg" width="60" height="60" class="rounded-5 ms-3">
+<div class="container">
+<h1>Jaffna Tours</h1>
+<div>
+<div>
+<a href="index.html" class="text-decoration-none me-3 text-white">Home</a>
+<a href="place.html" class="text-decoration-none me-3 text-white">Place</a>
+<a href="contact.html" class="text-decoration-none me-3 text-white">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="container text-center mt-4">
+<h1>Welcome to Northern Sri Lanka</h1>
+<p>Explore Jaffna, Nallur Temple, Casuarina Beach and Delft island with our.</p>
+<img src="Media\images (8).jpg" class="rounded" alt="Jaffna">
+</section>
+
+<section class="container mt-4">
+<h1>About Your Guide</h1>
+<h3>Hello! I am Vithu</h3>
+<p>I am a friendly local tour guide from jaffna. I have more than 5 years of experience in showing tourists around Northern Sri Lanka.</p>
+<p>I speak Tamil, Sinhala and English. I will help you visit temples beaches and islands safely and happily.</p>
+<ul>
+<li>5+ years Explore in jaffna Tourism.</li>
+<li>Licensed Local Tour Guide.</li>
+<li>Safe Driving and friendly Service.</li>
+<li>Speaks Tamil, Sinhala and English.</li>
+</ul>
+<p><b>Phone:</b>077 123 4567|<b>Email</b>vithu.tours@gmail.com</p>
+<a href="contact.html" class="btn btn-success">Book with me</a>
+</section>
+
+<section class="container mt-4">
+<h2>Trip Cost Calculator</h2>
+<div class="row">
+<div class="col-md-4">
+<label>Days</label>
+<input type="number" class="form-control" id="days" value="2">
+</div>
+<div class="col-md-4">
+<label>Persons</label>
+<input type="number" class="form-control" id="persons" value="2">
+</div>
+<div class="col-md-4">
+<label>Daily Rate Rs</label>
+<input type="number" class="form-control" id="rate" value="5000">
+</div>
+</div>
+<button class="btn btn-primary mt-3" onclick="calc()">Calculate Cost</button>
+<p class="fw-bold mt-3" id="result"></p>
+</section>
+
+<section class="container mt-3">
+<h5>Why Choose Us?</h5>
+<ul>
+<li>Experienced lical guides</li>
+<li>Safe and comfortable transport</li>
+<li>Best price in Jaffna</li>
+</ul>
+</section>
+
+<footer class="text-center">
+<p>&copy; 2026 Jaffna Tours | Jaffna, SriLanka</p>
+</footer>
+<script>
+function calc()
+{
+let days=Number(document.getElementById("days").value);
+let persons=Number(document.getElementById("persons").value);
+let rate=Number(document.getElementById("rate").value);
+let total=days*persons*rate;
+document.getElementById("result").innerHTML="Total Trip Cost: Rs. "+total;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<html>
+<head>
+<title>Tour Guide</title>
+<link rel="stylesheet" href="BootStrap\Bootstrap-docs\Css\bootstrap.min.css">
+<script src="BootStrap\Bootstrap-docs\Js\bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<header>
+<nav class="navbar bg-dark text-white">
+<img src="Media\WhatsApp Image 2026-12-04 at 06.30.00.jpeg" width="60" height="60" class="rounded-5 ms-3">
+<div class="container">
+<h1>Jaffna Tours</h1>
+<div>
+<div>
+<a href="index.html" class="text-decoration-none me-3 text-white">Home</a>
+<a href="place.html" class="text-decoration-none me-3 text-white">Place</a>
+<a href="contact.html" class="text-decoration-none me-3 text-white">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="container mt-3">
+<h3>Popular Places</h3>
+
+<p>Click a button to see details:</p>
+<button class="btn btn-warning" onclick="showplace('nallur')">Nallur Temple</button>
+<button class="btn btn-info" onclick="showplace('casuarina')">Casuarina Beach</button>
+<button class="btn btn-success" onclick="showplace('delft')">Delft island</button>
+<p id="placeInfo" class="mt-3 p-3 bg-light border rounded">Select a place to see details here</p>
+<div class="row mt-5">
+<div class="col-md-4">
+<div class="card">
+<img src="Media\images (8).jpg" height="250">
+<div class="card-body">
+<h5>Nallur</h5>
+<p>Famouse Hindu temple in Jaffna</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="Media\images (1).jpg" height="250">
+<div class="card-body">
+<h5>Casuarina</h5>
+<p>Clean and calm beach in karainagar</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="Media\images (3).jpg" height="250">
+<div class="card-body">
+<h5>Delft island</h5>
+<p>Island Famouse for wild horse and coralwalls</p>
+</div></div></div>
+</div>
+
+<h3 class="mt-3">Tour Package</h3>
+<table class="table table-bordered">
+<tr>
+<th>Package</th>
+<th>Days</th>
+<th>Price</th>
+</tr>
+<tr>
+<td>Jaffna city tour</td>
+<td>1 Day</td>
+<td>Rs. 5000</td>
+</tr>
+<tr>
+<td>Beach + island Tour</td>
+<td>2 Day</td>
+<td>Rs. 12000</td>
+</tr>
+<tr>
+<td>Full North Tour</td>
+<td>3 Day</td>
+<td>Rs. 18000</td>
+</tr>
+</table>
+</section>
+
+<footer class="text-center">
+<p>&copy; 2026 Jaffna Tours</p>
+</footer>
+
+<script>
+function showplace(place)
+{
+let info=document.getElementById("placeInfo");
+if (place == 'nallur')
+{
+info.innerHTML="Nallur Temple - Famouse temple in Jaffna"
+}
+else if (place == 'casuarina')
+{
+info.innerHTML="Casuarina Beach - Best beach for swimming"
+}
+else if (place == 'delft')
+{
+info.innerHTML="Delft Island - Famouse for wild horses"
+}
+}
+</script>
+</body>
+</html>
